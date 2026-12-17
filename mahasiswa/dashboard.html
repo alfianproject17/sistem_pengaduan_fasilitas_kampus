@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Mahasiswa - E-Complaint</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="login-page"> 
+
+    <!-- NAVBAR (Sama persis seperti di login) -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="../img/logo-telu.jpg" alt="Logo Telkom" class="logo-img">
+        </div>
+        
+        <div class="nav-actions">
+           <!-- Di dalam navbar dashboard.html -->
+            <div class="profile-dropdown">
+                <div class="profile-icon" id="btnProfil">👤</div>
+                <!-- Menu Dropdown (Tersembunyi awalnya) -->
+                 <div class="dropdown-menu" id="menuProfil">
+                    <a href="#">👤 <?= htmlspecialchars($_SESSION['nama_lengkap'] ?? $_SESSION['email']); ?></a>
+                    <a href="../login.php" style="color: red;">🚪 Logout</a>
+                </div>
+    </div>
+</div>
+        </div>
+    </nav>
+
+    <!-- KONTEN UTAMA DASHBOARD -->
+    <section class="dashboard-hero">
+        <h1 class="dashboard-title">pilih layanan:</h1>
+        
+        <div class="menu-grid">
+            <!-- Pilihan 1: Membuat Laporan -->
+           <!-- Ganti URL di bawah dengan link Google Forms asli kamu -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScEAauUqWUtz8-Bxm9dq5hhOu9uY-qQ0LrS9gX5-omTk69r2Q/viewform?usp=publish-editor" target="_blank" class="menu-card" id="menuBuatLaporan">
+                <div class="img-wrapper">
+                        <img src="../img/buat-laporan.png" alt="Buat Laporan">
+                </div>
+                <h2>membuat laporan</h2>
+            </a>
+
+            <!-- Pilihan 2: Cek Status Lapor -->
+           <a href="list-status.php" class="menu-card" id="menuCekStatus">
+                <div class="img-wrapper">
+                        <img src="../img/cek-status.png" alt="Cek Status">
+                 </div>
+                 <h2>cek status lapor</h2>
+            </a>
+        </div>
+    </section>
+
+    <!-- GARIS BAWAH (Sama seperti login) -->
+    <div class="bottom-slider">
+        <div class="line black"></div>
+        <div class="line red"></div>
+        <div class="line black"></div>
+    </div>
+        <script src="../script.js"></script>
+</body>
+</html>
